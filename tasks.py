@@ -7,8 +7,6 @@ try:
     GF = galois.GF(2 ** 5, irreducible_poly=37)
     print(f"Завдання 1: Створено поле {GF.name} з p=32 ({GF.irreducible_poly}).\n")
 except Exception as e:
-    print(f"Помилка при створенні поля Галуа: {e}")
-    print("Будь ласка, переконайтеся, що бібліотека 'galois' встановлена: pip install galois")
     sys.exit()
 
 # алфавіт
